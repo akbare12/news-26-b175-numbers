@@ -1,6 +1,7 @@
 SPDX-License-Identifier: MIT
 
-MIT License
+MIT License — this repository, including the rendered entry image
+(entry.png) and the generator (gen.py), is released under the MIT License.
 
 Copyright (c) 2026 9t6FpXaYUX1P6ebhSowLzar53XpLagD6etxL869bAifV
 
@@ -21,3 +22,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+The entry image (entry.png) is a news summary graphic rendered from the
+facts listed in gen.py; it is released under these same MIT terms.
